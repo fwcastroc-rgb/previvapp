@@ -1,0 +1,15 @@
+{
+  "name": "Previva | Clínica Digital",
+  "short_name": "Previva",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#059669",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%23ffffff'/%3E%3Crect x='24' y='24' width='144' height='144' rx='40' fill='none' stroke='%23059669' stroke-width='11'/%3E%3Cpath d='M81 48h30v33h33v30h-33v33H81v-33H48V81h33V48z' fill='none' stroke='%23059669' stroke-width='9' stroke-linejoin='round'/%3E%3Cpath d='M86 132V70h22.5C120.5 70 129 78.5 129 90s-8.5 20-20.5 20H86' fill='%23ffffff' stroke='%23059669' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
